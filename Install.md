@@ -7,6 +7,7 @@ Welcome to the google-ai wiki!
 <img width="430" height="792" alt="image" src="https://github.com/user-attachments/assets/c85fae12-f538-4179-9d94-143376a41e52" />
 <img width="435" height="778" alt="image" src="https://github.com/user-attachments/assets/71653cda-1215-447e-b78d-79f2d263c4bf" />
 <img width="426" height="425" alt="image" src="https://github.com/user-attachments/assets/db8b99fe-d546-4e1b-a72e-c3fe824c9642" />
+<img width="443" height="787" alt="image" src="https://github.com/user-attachments/assets/861d2bfa-e57d-4866-bbf9-4d9cbc1ef7ef" />
 
 
 
