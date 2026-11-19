@@ -3,6 +3,7 @@ Welcome to the google-ai wiki!
 <img width="938" height="714" alt="image" src="https://github.com/user-attachments/assets/9aea6262-8830-4150-8259-96af0bb05809" />
 ---
 ### Cài Google One
+<img width="565" height="629" alt="image" src="https://github.com/user-attachments/assets/4ec0b419-0bc0-4541-b8e4-12835ee1f361" />
 
 
 
