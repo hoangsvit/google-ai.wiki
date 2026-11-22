@@ -10,6 +10,15 @@ Welcome to the google-ai wiki!
 <img width="426" height="425" alt="image" src="https://github.com/user-attachments/assets/db8b99fe-d546-4e1b-a72e-c3fe824c9642" />
 <img width="443" height="787" alt="image" src="https://github.com/user-attachments/assets/861d2bfa-e57d-4866-bbf9-4d9cbc1ef7ef" />
 <img width="444" height="780" alt="image" src="https://github.com/user-attachments/assets/36a59b28-6ff7-4d17-8fbc-dc9795852752" />
+---
+Google AI Pro 12 month - Step 2
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4005950c-3709-4a88-83f3-cf6ba278d949" />
+<img width="517" height="968" alt="image" src="https://github.com/user-attachments/assets/9872a4fb-db93-48e3-9e2b-9f68689bd60c" />
+<img width="517" height="968" alt="image" src="https://github.com/user-attachments/assets/1003ad38-0157-4ad0-b2a1-16042c59d8e6" />
+----
+Google AI Pro 6 month - Step 3
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/6cf40278-1616-4658-bdd8-ca3747e694bf" />
+<img width="1482" height="762" alt="image" src="https://github.com/user-attachments/assets/33862078-4c65-478f-b228-81933f487ace" />
 
 
 
